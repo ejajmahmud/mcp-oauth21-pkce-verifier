@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-oauth21-pkce-verifier"
+version = "0.1.0"
+description = "MCP OAuth 2.1 + PKCE S256 challenge/verifier + RFC 8707 Resource Indicator and scope validator for Streamable HTTP MCP servers"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-oauth21-pkce-verifier = "mcp_oauth21_pkce_verifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_oauth21_pkce_verifier*"]
